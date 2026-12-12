@@ -25,9 +25,9 @@
       inputs.nixpkgs.follows = "nixpkgs";
     };
 
-    # codex 0.177.1 — drop once https://github.com/NixOS/nixpkgs/pull/600896 is merged
+    # codex 0.177.3 — drop once https://github.com/NixOS/nixpkgs/pull/601122 is merged
     nixpkgs-codex = {
-      url = "github:NixOS/nixpkgs?ref=pull/600896/head";
+      url = "github:NixOS/nixpkgs?ref=pull/601122/head";
       flake = false;
     };
   };

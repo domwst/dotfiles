@@ -60,16 +60,16 @@
     "nixpkgs-codex": {
       "flake": false,
       "locked": {
-        "lastModified": 1797006605,
-        "narHash": "sha256-7XwTPhjLxmUTh832SFCslraIDwAz3DguzzyinqfBqIo=",
+        "lastModified": 1797039764,
+        "narHash": "sha256-zfFgDIalTDAdho25YzE8UZqy+sj4RvgWVxQsIJ9a3dA=",
         "owner": "NixOS",
         "repo": "nixpkgs",
-        "rev": "f898d89e3cd89ef866d6b972e9578f244e2deebc",
+        "rev": "98d66418fbcbc7f98bc121fc9f69bb64c1c7ff16",
         "type": "github"
       },
       "original": {
         "owner": "NixOS",
-        "ref": "pull/600896/head",
+        "ref": "pull/601122/head",
         "repo": "nixpkgs",
         "type": "github"
       }
