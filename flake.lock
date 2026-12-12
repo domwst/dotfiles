@@ -57,29 +57,11 @@
         "type": "github"
       }
     },
-    "nixpkgs-codex": {
-      "flake": false,
-      "locked": {
-        "lastModified": 1797039764,
-        "narHash": "sha256-zfFgDIalTDAdho25YzE8UZqy+sj4RvgWVxQsIJ9a3dA=",
-        "owner": "NixOS",
-        "repo": "nixpkgs",
-        "rev": "98d66418fbcbc7f98bc121fc9f69bb64c1c7ff16",
-        "type": "github"
-      },
-      "original": {
-        "owner": "NixOS",
-        "ref": "pull/601122/head",
-        "repo": "nixpkgs",
-        "type": "github"
-      }
-    },
     "root": {
       "inputs": {
         "home-manager": "home-manager",
         "nix-darwin": "nix-darwin",
         "nixpkgs": "nixpkgs",
-        "nixpkgs-codex": "nixpkgs-codex",
         "rust-overlay": "rust-overlay",
         "tinycast": "tinycast"
       }
