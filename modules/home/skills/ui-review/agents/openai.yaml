@@ -1,0 +1,4 @@
+interface:
+  display_name: "UI-review"
+  short_description: "Run independent full UI and workflow reviews"
+  default_prompt: "Use $ui-review to have every reviewer independently cover the full UI, verify findings and rank fixes by user impact."
